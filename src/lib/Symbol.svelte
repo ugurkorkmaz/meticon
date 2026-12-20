@@ -1,5 +1,5 @@
 <script lang="ts">
-  import "@material-symbols/font-400/index.css";
+  import "./fonts.css";
   import type { SymbolProps } from "./index";
 
   let {

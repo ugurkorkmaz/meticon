@@ -52,7 +52,7 @@ The `IconType`, `IconProps`, `SymbolVariant` and `SymbolProps` TypeScript types 
 
 ### Fonts
 
-The icon fonts are bundled from the `@fontsource/material-icons*` and `@material-symbols/font-400` packages, so no CDN request is made at runtime. `Icon` loads all five Material Icons styles; `Symbol` loads Material Symbols at weight 400 with the variable `FILL` axis. If you need other Material Symbols axes (weight, grade, optical size), load the variable font yourself and override `font-variation-settings`.
+The icon fonts are bundled from the `@fontsource/material-icons*` and `@material-symbols/font-400` packages, so no CDN request is made at runtime. Only `woff2` files are referenced (supported by all modern browsers), so builds emit eight font files instead of sixteen. `Icon` loads all five Material Icons styles; `Symbol` loads Material Symbols at weight 400 with the variable `FILL` axis. If you need other Material Symbols axes (weight, grade, optical size), load the variable font yourself and override `font-variation-settings`.
 
 Styling
 -------

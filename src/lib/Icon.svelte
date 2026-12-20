@@ -1,9 +1,5 @@
 <script lang="ts">
-  import "@fontsource/material-icons/400.css";
-  import "@fontsource/material-icons-outlined/400.css";
-  import "@fontsource/material-icons-round/400.css";
-  import "@fontsource/material-icons-sharp/400.css";
-  import "@fontsource/material-icons-two-tone/400.css";
+  import "./fonts.css";
   import type { IconProps } from "./index";
 
   let {

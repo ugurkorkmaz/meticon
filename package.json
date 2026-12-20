@@ -14,7 +14,7 @@
     "google-material-icons-svelte",
     "google-material-icons-sveltekit"
   ],
-  "version": "2.0.0",
+  "version": "2.0.1",
   "license": "MIT",
   "packageManager": "pnpm@12.26.0",
   "repository": {
@@ -30,8 +30,8 @@
   },
   "author": {
     "name": "Uğur Korkmaz",
-    "email": "git+meticon@ugurkorkmaz.net",
-    "url": "https://ugurkorkmaz.net",
+    "email": "meticon@ugurkorkmaz.tr",
+    "url": "https://ugurkorkmaz.tr",
     "twitter": "@ugurkorkmaz"
   },
   "scripts": {
