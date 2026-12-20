@@ -71,4 +71,4 @@ pnpm lint     # prettier + eslint
 pnpm build    # demo site + package (dist/)
 ```
 
-Releases are published to npm from the `Publish` GitHub Actions workflow when a GitHub release is published. Add an `NPM_TOKEN` repository secret with an npm automation token before publishing.
+Releases are staged for npm from the `Publish` GitHub Actions workflow when a GitHub release is published. Add an `NPM_TOKEN` repository secret before publishing. After the workflow finishes, approve the staged version with 2FA on npmjs.com or by running `npm stage approve <stage-id>`.
