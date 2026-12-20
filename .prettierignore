@@ -1,0 +1,15 @@
+# Package Managers
+package-lock.json
+pnpm-lock.yaml
+
+# Generated / static assets
+/build/
+/dist/
+/.svelte-kit/
+/static/
+
+# Repo docs kept as-is
+CODE_OF_CONDUCT.md
+CONTRIBUTING.md
+SECURITY.md
+LICENSE

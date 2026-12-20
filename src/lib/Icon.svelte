@@ -1,30 +1,42 @@
 <script lang="ts">
-  let className = "";
-  let iconName = "";
-  let iconType: "filled" | "outlined" | "round" | "sharp" | "two-tone" = "filled";
-  let style = "";
-  export { className as class, iconName as name, iconType as type, style };
+  import "@fontsource/material-icons/400.css";
+  import "@fontsource/material-icons-outlined/400.css";
+  import "@fontsource/material-icons-round/400.css";
+  import "@fontsource/material-icons-sharp/400.css";
+  import "@fontsource/material-icons-two-tone/400.css";
+  import type { IconProps } from "./index";
+
+  let {
+    name,
+    type = "filled",
+    size,
+    class: className = "",
+    style = "",
+    ...rest
+  }: IconProps = $props();
+
+  let labelled = $derived(
+    rest["aria-label"] !== undefined || rest["aria-labelledby"] !== undefined
+  );
+
+  let computedStyle = $derived(
+    `${
+      size !== undefined ? `font-size: ${typeof size === "number" ? `${size}px` : size};` : ""
+    }${style}`
+  );
 </script>
 
 <i
   translate="no"
-  class="select-none material-icons {iconType} {className}"
-  {style}
+  class="select-none material-icons {type} {className}"
+  style={computedStyle}
+  aria-hidden={labelled ? undefined : "true"}
+  {...rest}
 >
-  {iconName}
+  {name}
 </i>
 
 <style>
-  @font-face {
-    font-family: "Material Icons";
-    font-style: normal;
-    font-weight: 400;
-    src: url("https://meticon.ugurkorkmaz.net/meticon.ttf") format("truetype");
-    src: local("Material Icons"), local("MaterialIcons-Regular"), 
-      url(https://fonts.gstatic.com/s/materialicons/v140/flUhRq6tzZclQEJ-Vdg-IuiaDsNc.woff2) format('woff2'),
-      url(https://fonts.gstatic.com/s/materialicons/v140/flUhRq6tzZclQEJ-Vdg-IuiaDsNa.woff) format('woff'),
-      url(https://fonts.gstatic.com/s/materialicons/v140/flUhRq6tzZclQEJ-Vdg-IuiaDsNc.woff2) format('woff2')
-  }
   .select-none {
     user-select: none;
   }
@@ -40,16 +52,9 @@
     word-wrap: normal;
     white-space: nowrap;
     direction: ltr;
-
-    /* Support for all WebKit browsers. */
     -webkit-font-smoothing: antialiased;
-    /* Support for Safari and Chrome. */
     text-rendering: optimizeLegibility;
-
-    /* Support for Firefox. */
     -moz-osx-font-smoothing: grayscale;
-
-    /* Support for IE. */
     font-feature-settings: "liga";
   }
   .material-icons.filled {
