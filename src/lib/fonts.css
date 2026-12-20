@@ -1,0 +1,63 @@
+/* Material Icons — woff2 only (all modern browsers support it) */
+@font-face {
+  font-family: "Material Icons";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("@fontsource/material-icons/files/material-icons-latin-400-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Material Icons Outlined";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("@fontsource/material-icons-outlined/files/material-icons-outlined-latin-400-normal.woff2")
+    format("woff2");
+}
+@font-face {
+  font-family: "Material Icons Round";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("@fontsource/material-icons-round/files/material-icons-round-latin-400-normal.woff2")
+    format("woff2");
+}
+@font-face {
+  font-family: "Material Icons Sharp";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("@fontsource/material-icons-sharp/files/material-icons-sharp-latin-400-normal.woff2")
+    format("woff2");
+}
+@font-face {
+  font-family: "Material Icons Two Tone";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("@fontsource/material-icons-two-tone/files/material-icons-two-tone-latin-400-normal.woff2")
+    format("woff2");
+}
+
+/* Material Symbols — woff2 only */
+@font-face {
+  font-family: "Material Symbols Outlined";
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url("@material-symbols/font-400/material-symbols-outlined.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Material Symbols Rounded";
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url("@material-symbols/font-400/material-symbols-rounded.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Material Symbols Sharp";
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url("@material-symbols/font-400/material-symbols-sharp.woff2") format("woff2");
+}

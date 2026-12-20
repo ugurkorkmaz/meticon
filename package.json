@@ -14,7 +14,7 @@
     "google-material-icons-svelte",
     "google-material-icons-sveltekit"
   ],
-  "version": "2.0.0",
+  "version": "2.0.1",
   "license": "MIT",
   "packageManager": "pnpm@12.26.0",
   "repository": {
